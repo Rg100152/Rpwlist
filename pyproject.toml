@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rpwlist"
+version = "1.0.0"
+description = "Rpwlist - Red-Team & Pen-Testing Password List Generator"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+  { name = "Raj Gautam" }
+]
+keywords = ["password", "wordlist", "pentesting", "red-team", "cybersecurity", "cli"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+  "Topic :: Utilities",
+]
+dependencies = [
+  "colorama>=0.4.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/Rg100152/Rpwlist"
+Repository = "https://github.com/Rg100152/Rpwlist"
+Issues = "https://github.com/Rg100152/Rpwlist/issues"
+
+[project.scripts]
+rpwlist = "rpwlist.main:main"
+
+[tool.setuptools.packages.find]
+include = ["rpwlist*"]
